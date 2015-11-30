@@ -8,7 +8,7 @@
 >    if you have an ami, you can write the name out into a properties file and then set “amiName” = “${trigger.properties.amiName}” inside of the deploy stage’s JSON
 >    
 ​>    [12:18] 
->    ( pipeline actions -> edit as JSON )
+>    pipeline actions -> edit as JSON
 >    
 ​>    [12:18] 
 >    the amiName should go inside of the cluster definition(edited)
